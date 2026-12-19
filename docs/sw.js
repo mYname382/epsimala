@@ -1,7 +1,7 @@
 // EPSIMALA — fonctionnement hors ligne et mise à jour automatique.
 // À chaque publication, tools/release.py change VERSION : l'appareil télécharge la nouvelle version
 // en arrière-plan et l'utilise au lancement suivant. La progression des enfants (IndexedDB) n'est jamais touchée.
-const VERSION = '3.0.0-alpha.2+3820a4087e';
+const VERSION = '3.0.0-alpha.3+0add3dd8fb';
 const CACHE = 'epsimala-' + VERSION;
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png',
   'audio/common.mp3', 'audio/common.idx.json', 'audio/count.idx.json', 'audio/letters.idx.json', 'audio/logic.idx.json'];
