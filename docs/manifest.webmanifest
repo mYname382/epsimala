@@ -1,0 +1,17 @@
+{
+  "name": "EPSIMALA",
+  "short_name": "EPSIMALA",
+  "description": "Jeux éducatifs pour les 5-10 ans : lettres, nombres, mémoire, observation.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#8FD6FF",
+  "theme_color": "#2F7BF6",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

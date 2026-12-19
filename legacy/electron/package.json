@@ -1,0 +1,8 @@
+{
+  "name": "les-ptits-malins",
+  "productName": "EPSIMALA",
+  "version": "3.0.0-alpha.2",
+  "description": "Jeux éducatifs pour les 5-10 ans",
+  "main": "main.js",
+  "author": "Great HR"
+}
